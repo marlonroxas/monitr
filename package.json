@@ -1,0 +1,33 @@
+{
+  "name": "monitr-health-dashboard",
+  "version": "1.0.0",
+  "description": "MoniTR - Environment Health Monitoring Dashboard",
+  "private": true,
+  "license": "PROPRIETARY",
+  "author": "Internal Development Team",
+  "workspaces": [
+    "client"
+  ],
+  "dependencies": {
+    "abort-controller": "^3.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0",
+    "nodemon": "^3.1.10"
+  },
+  "scripts": {
+    "server": "nodemon server.js",
+    "client": "cd client && yarn start",
+    "start": "concurrently \"yarn server\" \"yarn client\"",
+    "build": "cd client && yarn build",
+    "clean": "rm -rf node_modules client/node_modules && yarn install",
+    "test": "cd client && yarn test"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "yarn": ">=1.22.0"
+  }
+}

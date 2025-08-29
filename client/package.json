@@ -1,0 +1,38 @@
+{
+  "name": "monitr-dashboard-client",
+  "version": "1.0.0",
+  "description": "MoniTR Health Dashboard React Client",
+  "private": true,
+  "dependencies": {
+    "elevate-ui": "^1.2.4",
+    "formik": "^2.4.6",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "^5.0.1",
+    "styled-components": "^6.1.19",
+    "yup": "^1.7.0"
+  },
+  "scripts": {
+    "start": "cross-env NODE_OPTIONS='--no-deprecation' craco start",
+    "start:open": "cross-env NODE_OPTIONS='--no-deprecation' OPEN_BROWSER=true craco start",
+    "build": "craco build",
+    "test": "craco test",
+    "eject": "react-scripts eject"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@craco/craco": "7.1.0",
+    "cross-env": "^7.0.3"
+  }
+}

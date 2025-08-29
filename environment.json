@@ -1,0 +1,67 @@
+{
+  "environments": {
+    "s1nxt": [
+      { "assetName": "FYB-miniapp", "url": "https://httpbin.org/status/200" },
+      { "assetName": "IPEM-miniapp", "url": "https://httpbin.org/status/201" },
+      { "assetName": "BPMA-miniapp", "url": "https://httpbin.org/status/401" },
+      { "assetName": "CPR-miniapp", "url": "https://httpbin.org/status/403" },
+      { "assetName": "BPEM-miniapp", "url": "https://httpbin.org/status/404" },
+      { "assetName": "DAF-miniapp", "url": "https://httpbin.org/status/500" },
+      { "assetName": "PROCESS-APP", "url": "https://nonexistent-domain-demo-12345.invalid" },
+      { "assetName": "CE-miniapp", "url": "https://httpbin.org/delay/15" }
+    ],
+    "s4nxt": [
+      { "assetName": "FYB-miniapp", "url": "https://httpbin.org/status/204" },
+      { "assetName": "IPEM-miniapp", "url": "https://httpbin.org/status/301" },
+      { "assetName": "CPR-miniapp", "url": "https://httpbin.org/status/302" },
+      { "assetName": "BPEM-miniapp", "url": "https://httpbin.org/status/400" },
+      { "assetName": "BPE-miniapp", "url": "https://httpbin.org/status/405" },
+      { "assetName": "DAF-miniapp", "url": "https://httpbin.org/status/409" },
+      { "assetName": "PROCESS-APP", "url": "https://httpbin.org/status/503" },
+      { "assetName": "CE-miniapp", "url": "https://httpbin.org/status/502" }
+    ],
+    "s5nxt": [
+      { "assetName": "BPMA-miniapp", "url": "https://httpbin.org/status/202" },
+      { "assetName": "BPE-miniapp", "url": "https://httpbin.org/status/304" },
+      { "assetName": "CPR-miniapp", "url": "https://httpbin.org/status/307" },
+      { "assetName": "DAF-miniapp", "url": "https://httpbin.org/status/408" },
+      { "assetName": "PROCESS-APP", "url": "https://httpbin.org/status/504" },
+      { "assetName": "CE-miniapp", "url": "https://httpbin.org/status/418" }
+    ],
+    "SIT1": [
+      { "assetName": "FYB-miniapp", "url": "https://httpbin.org/status/200" },
+      { "assetName": "CPR-miniapp", "url": "https://httpbin.org/status/308" },
+      { "assetName": "BPE-miniapp", "url": "https://httpbin.org/status/410" },
+      { "assetName": "DAF-miniapp", "url": "https://httpbin.org/status/422" },
+      { "assetName": "PROCESS-APP", "url": "https://httpbin.org/status/501" },
+      { "assetName": "CE-miniapp", "url": "https://httpbin.org/status/429" }
+    ],
+    "SIT4": [
+      { "assetName": "BPMA-miniapp", "url": "https://httpbin.org/status/200" },
+      { "assetName": "IPEM-miniapp", "url": "https://httpbin.org/status/201" },
+      { "assetName": "BPEM-miniapp", "url": "https://httpbin.org/status/204" },
+      { "assetName": "DAF-miniapp", "url": "https://httpbin.org/status/505" },
+      { "assetName": "PROCESS-APP", "url": "https://httpbin.org/status/508" },
+      { "assetName": "CE-miniapp", "url": "https://httpbin.org/status/507" }
+    ],
+    "SIT5": [
+      { "assetName": "BPE-miniapp", "url": "https://httpbin.org/status/202" },
+      { "assetName": "BPMA-miniapp", "url": "https://httpbin.org/status/401" },
+      { "assetName": "CPR-miniapp", "url": "https://expired.badssl.com" },
+      { "assetName": "DAF-miniapp", "url": "https://wrong.host.badssl.com" },
+      { "assetName": "PROCESS-APP", "url": "https://httpbin.org/status/522" },
+      { "assetName": "CE-miniapp", "url": "https://httpbin.org/status/521" }
+    ],
+    "PROD": [
+      { "assetName": "BPE-miniapp", "url": "https://httpbin.org/status/200" },
+      { "assetName": "FYB-miniapp", "url": "https://httpbin.org/status/201" },
+      { "assetName": "IPEM-miniapp", "url": "https://httpbin.org/status/202" },
+      { "assetName": "BPMA-miniapp", "url": "https://httpbin.org/status/204" },
+      { "assetName": "CPR-miniapp", "url": "https://httpbin.org/status/301" },
+      { "assetName": "BPEM-miniapp", "url": "https://httpbin.org/status/302" },
+      { "assetName": "DAF-miniapp", "url": "https://httpbin.org/status/523" },
+      { "assetName": "PROCESS-APP", "url": "https://self-signed.badssl.com" },
+      { "assetName": "CE-miniapp", "url": "https://httpbin.org/status/524" }
+    ]
+  }
+}
